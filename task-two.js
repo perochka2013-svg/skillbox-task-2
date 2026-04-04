@@ -17,20 +17,14 @@ console.log(min2 + NumberInRange2);
 let b = min + NumberInRange;
 let b2 = min2 + NumberInRange2;
 
-console.log("b > b2 :");
-console.log(b > b2);
+console.log("b > b2 :", b > b2);
 
-console.log("b < b2 :");
-console.log(b < b2);
+console.log("b < b2 :", b < b2);
 
-console.log("b <= b2 :");
-console.log(b <= b2);
+console.log("b <= b2 :", b <= b2);
 
-console.log("b >= b2 :");
-console.log(b >= b2);
+console.log("b >= b2 :", b >= b2);
 
-console.log("b === b2 :");
-console.log(b === b2);
+console.log("b === b2 :", b === b2);
 
-console.log("b !== b2 :");
-console.log(b !== b2);
+console.log("b !== b2 :", b !== b2);
